@@ -9,7 +9,7 @@ libboost-all-dev (1.65 -- aptitude)
 openmpi-common (2.1.1-8 -- aptitude)  
 google sparsehash ( -- compiled from git)  
 samtools  (1.7 -- aptitude)  
-picard  tools ( -- compiled from git)
+picard  tools ( -- compiled from git)  
 GATK  (4.1.5.0 -- compiled from git)
 vcf2phylip  
 vcftools  (0.1.17 -- compiled from git)  
