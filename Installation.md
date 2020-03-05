@@ -2,11 +2,12 @@
 ## Dependencies: 
 
 abyss-PE  
-samtools  
+libboost-all-dev (1.65)  
+samtools  (1.7)  
 picard  
 GATK  
 vcf2phylip  
-vcftools  
+vcftools  (0.1.17)  
 fastStructure 
 plink 
 
