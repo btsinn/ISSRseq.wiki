@@ -12,8 +12,8 @@ vcf2phylip
 vcftools  (0.1.17 -- compiled from git)  
 fastStructure 
 plink 
-pigz (2.4-1 -- aptitude)
-zsh (5.4.2-3ubuntu3.1 -- aptitude)
+pigz (2.4-1 -- aptitude)  
+zsh (5.4.2-3ubuntu3.1 -- aptitude)  
 
 _R with the following packages installed_:  
 vcfR  
