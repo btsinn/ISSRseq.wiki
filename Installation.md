@@ -23,11 +23,11 @@ poppr
 ape   
 RColorBrewer   
 igraph   
-ggplot2 
+ggplot2  
 reshape2  
-LEA 
-netview 
-networkD3 
+LEA  
+netview  
+networkD3   
 radiator  
 parallel  
 pcadapt  
