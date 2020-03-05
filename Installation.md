@@ -1,6 +1,8 @@
 
 ## Dependencies (version and installation used for development): 
 
+Developed on Ubuntu Linux 18.04 LTS -- no other OS tested.
+
 abyss-PE  
 libboost-all-dev (1.65 -- aptitude)
 openmpi-common (2.1.1-8 -- aptitude)  
