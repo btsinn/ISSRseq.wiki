@@ -11,10 +11,9 @@ google sparsehash ( -- compiled from git)
 samtools  (1.7 -- aptitude)  
 picard  tools ( -- compiled from git)  
 GATK  (4.1.5.0 -- compiled from git)  
-vcf2phylip    
+vcf2phylip  (2.1 -- phython script from git)  
 vcftools  (0.1.17 -- compiled from git)  
-fastStructure   
-plink   
+plink (1.07 -- binary from git)  
 pigz (2.4-1 -- aptitude)  
 zsh (5.4.2-3ubuntu3.1 -- aptitude)  
 
