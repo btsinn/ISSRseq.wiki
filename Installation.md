@@ -18,11 +18,11 @@ pigz (2.4-1 -- aptitude)
 zsh (5.4.2-3ubuntu3.1 -- aptitude)  
 
 ### _R with the following packages installed_:  
-vcfR  
-poppr 
-ape 
-RColorBrewer  
-igraph  
+vcfR   
+poppr   
+ape   
+RColorBrewer   
+igraph   
 ggplot2 
 reshape2  
 LEA 
