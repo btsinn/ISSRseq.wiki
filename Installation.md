@@ -3,7 +3,8 @@
 
 _Developed on Ubuntu Linux 18.04 LTS -- no other OS tested._
 
-abyss-PE  
+abyss-PE  (-- compiled from git with the following flags: --with-boost=/usr/local/include --with-mpi=/usr/lib/openmpi CPPFLAGS=-I/usr/local/include --enable-maxk=160 --with-sqlite=opt/sqlite3)  
+
 libboost-all-dev (1.65 -- aptitude)
 openmpi-common (2.1.1-8 -- aptitude)  
 google sparsehash ( -- compiled from git)  
