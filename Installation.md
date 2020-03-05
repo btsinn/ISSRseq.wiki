@@ -1,15 +1,19 @@
 
-## Dependencies: 
+## Dependencies (version and installation used for development): 
 
 abyss-PE  
-libboost-all-dev (1.65)  
-samtools  (1.7)  
+libboost-all-dev (1.65 -- aptitude)
+openmpi-common (2.1.1-8 -- aptitude)  
+google sparsehash ( -- compiled from git)  
+samtools  (1.7 -- aptitude)  
 picard  
 GATK  
 vcf2phylip  
-vcftools  (0.1.17)  
+vcftools  (0.1.17 -- compiled from git)  
 fastStructure 
 plink 
+pigz (2.4-1 -- aptitude)
+zsh (5.4.2-3ubuntu3.1 -- aptitude)
 
 _R with the following packages installed_:  
 vcfR  
