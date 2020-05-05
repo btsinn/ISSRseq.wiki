@@ -47,7 +47,6 @@ Length          Scaffolds       Contigs         Length          Length          
     500                    959             959         721,964         721,964   100.00%
    1 KB                    136             136         182,250         182,250   100.00%
 
-
 Final assembly, entropy above 0.85, and re-trimmed:  
 
 A       C       G       T       N       IUPAC   Other   GC      GC_stdev   
@@ -69,7 +68,6 @@ Length          Scaffolds       Contigs         Length          Length          
     250                  3,822           3,822       1,689,408       1,689,408   100.00%
     500                    959             959         721,964         721,964   100.00%
    1 KB                    136             136         182,250         182,250   100.00%
-
 
 Final assembly after filtering of possible contaminants:
 
@@ -94,4 +92,3 @@ Length          Scaffolds       Contigs         Length          Length          
     250                  2,945           2,945       1,327,092       1,327,092   100.00%
     500                    768             768         589,448         589,448   100.00%
    1 KB                    117             117         158,791         158,791   100.00%
-
