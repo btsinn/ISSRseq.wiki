@@ -1,14 +1,13 @@
 ### Rationale
 
-The inclusion of non-target sequences when using ISSRseq should be assumed. The `ISSRseq_FilterContaminants` bash script identifies loci that appear to be from common plant fungal pathogens, mycorrhizae, and humans.
+The inclusion of non-target sequences when using ISSRseq should be assumed. The `ISSRseq_FilterContaminants` bash script identifies loci that appear to be from common plant fungal pathogens and mycorrhizae (one from each genus available),as well as humans.
 
 
-### Genomes used for Filtering
+## Genomes used for Filtering
 
-### [Mycorrhizal Fungi](https://genome.jgi.doe.gov/portal/pages/dynamicOrganismDownload.jsf?organism=Mycorrhizal_fungi) (one from each genus available)
+### [Mycorrhizal Fungi](https://genome.jgi.doe.gov/portal/pages/dynamicOrganismDownload.jsf?organism=Mycorrhizal_fungi)  
 
-
-Acephala macrosclerotiorum EW76-UTF0540 v1.0: Project: 1034881, Acema1  
+_Acephala macrosclerotiorum_ EW76-UTF0540 v1.0: Project: 1034881, Acema1  
 Amanita muscaria Koide v1.0: Project: 403202, Amamu1  
 Boletus coccyginus 2016PMI039 v1.0: Project: 1234182, Bolcoc1  
 Cantharellus anzutake C23 v1.0: Project: 1006245, Cananz1  
