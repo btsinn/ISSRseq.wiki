@@ -1,5 +1,7 @@
 Assembly of trimmed reads results in contigs that are themselves trimmed. Currently, this final assembly is length filtered to a desired minimum locus length, and is trimmed using the ISSR priming sequences (repeats), a GC content minimum of 0.35 and a maximum of 0.65, and a minimum entropy threshold of 0.85. 
 
+The comparison below shows the result of using a minimum locus length of 250 bp. Notice that the number of loci below 250 bp is larger than the number equal to or longer than this cutoff.
+
 Raw Assembly output from Abyss:
 
 `bsinn@ginger:/nvme/bsinn/ISSRseq_dev$ bbstats.sh 90sim_contamfilterwithhuman_2020_05_05_09_33/reference/reference-contigs.fa`
