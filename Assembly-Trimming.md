@@ -79,9 +79,6 @@ Main genome contig sequence total:      1.327 MB        0.000% gap
 Main genome contig N/L50:               924/462  
 Main genome contig N/L90:               2450/277  
 Max contig length:                      2.246 KB  
-Number of scaffolds > 50 KB:            0  
-% main genome in scaffolds > 50 KB:     0.00%  
-
 
 Minimum         Number          Number          Total           Total           Scaffold
 Scaffold        of              of              Scaffold        Contig          Contig
