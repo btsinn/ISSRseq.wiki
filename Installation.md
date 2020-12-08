@@ -1,3 +1,4 @@
+The ISSRseq pipeline depends on multiple programs, which the user will need to properly install. We do not supply an installation script or support for these programs, each of which is well documented by its own developer. 
 
 ## Dependencies (version and installation used for development): 
 
