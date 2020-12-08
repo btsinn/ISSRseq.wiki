@@ -1,7 +1,6 @@
-### Rationale
+### Introduction
 
-The inclusion of non-target sequences when using ISSRseq should be assumed. The `ISSRseq_FilterContaminants` bash script identifies loci that appear to be from common plant fungal pathogens and mycorrhizae (one from each genus available),as well as humans.
-
+The inclusion of non-target sequences when using ISSRseq should be assumed. The `ISSRseq_AssembleReference` BASH script attempts to identify de novo assembled ISSRseq loci that appear to be from common plant fungal pathogens, symbionts, mycorrhizae, and/or from humans. These loci are then removed from the de novo reference assembly, and are saved separately in case the user is interested in working with these putative contaminant loci.
 
 ## Genomes used for Filtering
 
