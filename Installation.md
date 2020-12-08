@@ -2,7 +2,7 @@ The ISSRseq pipeline depends on multiple programs, which the user will need to p
 
 ## Dependencies (version and installation used for development): 
 
-_Developed on Ubuntu Linux 18.04 LTS -- no other OS tested._
+_Developed on Ubuntu Linux 16.04 or 18.04 LTS -- no other OS tested._
 
 abyss-PE  (-- compiled from git with the following flags: --with-boost=/usr/local/include CPPFLAGS=-I/usr/local/include --enable-maxk=160 --with-sqlite=opt/sqlite3)  
 
