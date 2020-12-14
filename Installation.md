@@ -2,7 +2,7 @@ The ISSRseq pipeline depends on multiple programs, which the user will need to p
 
 We do not supply an installation script or support for these programs, each of which is well documented by its own developer. 
 
-Once the 
+The user can execute any of the supplied BASH scripts.
 
 ## Pipeline Dependencies: 
 
