@@ -23,7 +23,7 @@ pigz (2.4-1 -- aptitude)
 zsh (5.4.2-3ubuntu3.1 -- aptitude)  
 bbmap and bbduk (38.51 -- available via: https://sourceforge.net/projects/bbmap/files/BBMap_38.51.tar.gz/download) 
 
-### _R with the following packages installed_:  
+### The following packages are required to conduct population genomic analyses using the supplied R script:  
 vcfR   
 poppr   
 ape   
