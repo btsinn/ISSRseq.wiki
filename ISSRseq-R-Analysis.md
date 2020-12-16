@@ -1,0 +1,176 @@
+
+## Introduction
+
+The purpose of this script is to provide a guide to the simple population genetic analyses used in our manuscript "ISSRseq: an extensible, low-cost, and efficient method for reduced representation sequencing". More specifically result examples displayed here are from our analysis of the *C. striata* dataset. Packages utilized here are capable of of a large variety of analyses not presented in our work. Additionally, figures in this document were finalized in Adobe Illustrator for publication but can be edited to increase quality within R by the user. For basic scripts used to create figures please reference our full R script.   
+
+## Package Install
+Package for data processing from VCF file
+```r
+library(vcfR)
+```
+
+Packages for population genetic analyses (AMOVA, bootstrapping ect.)
+```r
+library(poppr); library(adegenet); library(ape); library(mmod); 
+library(magrittr); library(hierfstat); library(pegas)
+```
+
+Package for local adaptation analysis.
+```r
+library(pcadapt)
+```
+
+Package for admixture analysis
+```r
+library(LEA)
+```
+
+Packages for figures and plots
+```r
+library(ggplot2); library(plot3D); library(plotly); library(igraph);
+library(RColorBrewer); library(grid); library(R.devices)
+```
+
+Package for Wes Anderson themed color palettes (Range 4-5 colors).  
+Choices include: BottleRocket1, BottleRocket2, Rushmore1, Royal1, Royal2, Zissou1, Darjeeling1, Darjeeling2, Chevalier1,
+FantasticFox1, Moonrise1, Moonrise2, Moonrise3, Cavalcanti1, GrandBudapest1, GrandBudapest2, IsleofDogs1, IsleofDogs2
+```r
+library(wesanderson)
+```
+## Importing and formatting datasets for analysis
+
+1. Import GATK filtered VCF file.
+```r
+filtered_vcf <- read.vcfR("Striata_Filtered-0.2_24078.vcf")
+```
+
+2. VCF can be stored as different object types including genlight (binary SNPs), genid (allelic counts), and genclone (multilocus genotype for clonal populations).
+```r
+my_genlight <- vcfR2genlight(filtered_vcf)
+my_genind <- vcfR2genind(filtered_vcf)
+```
+
+3. Import sample ID and population map.
+```r
+pop_data <- read.table("Striata_allsamples.txt", sep = "\t", header = FALSE)
+```
+
+4. Example of population sample file. V1 = Individual; V2 = Sampling locality; V3 = Region; V4 = Combination of V1, V2, and V3.
+```r
+head(pop_data)
+```
+
+```
+       V1        V2                    V3                                   V4
+1 103a_NM  Otero-NM var-vreelandii-SW-USA  103a_Otero-NM_var-vreelandii-SW-USA
+2 103b_NM  Otero-NM var-vreelandii-SW-USA  103b_Otero-NM_var-vreelandii-SW-USA
+3 103d_NM  Otero-NM var-vreelandii-SW-USA  103d_Otero-NM_var-vreelandii-SW-USA
+4 103e_NM  Otero-NM var-vreelandii-SW-USA  103e_Otero-NM_var-vreelandii-SW-USA
+5 110a_AZ Graham-AZ var-vreelandii-SW-USA 110a_Graham-AZ_var-vreelandii-SW-USA
+6 110b_AZ Graham-AZ var-vreelandii-SW-USA 110b_Graham-AZ_var-vreelandii-SW-USA
+```
+
+5. Make sure to double check that the order of individuals between your population sample file and SNP matrix match.
+```r
+my_genlight@ind.names
+```
+
+```r
+[1] "103a_NM"   "103b_NM"   "103d_NM"   "103e_NM"   "110a_AZ"   "110b_AZ"  
+[7] "110c_AZ"   "112b_AZ"   "114a_UT"   "114b_UT"   "114c_UT"   "114d_UT"  
+[13] "116a_UT"   "116b_UT"   "116c_UT"   "116d_UT"   "116e_UT"   "120a_UT"  
+[19] "120b_UT"   "120c_UT"   "120d_UT"   "120e_UT"   "135a_WY"   "135b_WY"  
+[25] "135c_WY"   "135d_WY"   "13b_OR"    "13c_OR"    "163a_CO"   "163b_CO"  
+[31] "163c_CO"   "163d_CO"   "163e_CO"   "177_4_ID"  "177_5_ID"  "177a_ID"  
+[37] "177b_ID"   "187_1_MT"  "187_2_MT"  "187_3_MT"  "187_4_MT"  "187_5_MT" 
+[43] "219b_BC"   "219c_BC"   "242a_CA"   "242b_CA"   "242c_CA"   "242d_CA"  
+[49] "242e_CA"   "246b_CA"   "246f_CA"   "246g_CA"   "253a_CA"   "253b_CA"  
+[55] "253c_CA"   "253d_CA"   "253e_CA"   "29a_OR"    "29b_OR"    "312a_CA"  
+[61] "312b_CA"   "312c_CA"   "350a_OR"   "350b_OR"   "374c_CA"   "374d_CA"  
+[67] "374e_CA"   "374f_CA"   "374g_CA"   "39a_WA"    "39b_WA"    "427a_CA"  
+[73] "427b_CA"   "428b_CA"   "432a_CA"   "432b_CA"   "432c_CA"   "432d_CA"  
+[79] "48a_WA"    "48b_WA"    "9a_CA"     "HeshA_Man" "HeshB_Man"
+```
+
+6. Set the ploidy of your individuals and assign the population groups you want to use for PCA. Here we have used *C. striata* region from the population sample file.
+```r
+ploidy(my_genlight) <- 2; 
+ploidy(my_genind) <- 2;
+pop(my_genlight) <- pop_data$V3;
+pop(my_genind) <- pop_data$V3
+```
+
+7. Next assign strata to your SNP matrix for use in building hierarchies in AMOVA. 
+```r
+samplingstrata <- as.data.frame(pop_data$V4);
+strata(my_genlight) <- samplingstrata;
+strata(my_genind) <- samplingstrata;
+splitStrata(my_genlight) <- ~Individual/Locality/Region;
+splitStrata(my_genind) <- ~Individual/Locality/Region
+```
+
+8. Finally, you can create datasets from your genlight and genind objects that are helpful in analyzing clonal populations.
+```r
+my_snpclone <- poppr::as.snpclone(my_genlight)
+my_genclone <- poppr::as.genclone(my_genind)
+```
+## Analysis of molecular variance with the poppr package
+For more information about the poppr package: https://grunwaldlab.github.io/poppr/reference/poppr-package.html
+
+AMOVA with hierarchy of Sampling locality within Region
+```r
+striata_AMOVA <- poppr.amova(my_genclone, ~Region/Locality, within = TRUE)
+```
+
+```r
+striata_AMOVA$results
+```
+
+Variable | Df | Sum Sq | Mean Sq
+-------- | -- | ------ | -------
+Between Region | 4 | 8763.021 | 2190.7552
+Between samples Within Region | 20 | 4134.197 | 206.7099
+Within samples | 58 | 7515.664 | 129.5804
+Total | 82 | 20412.882 | 248.9376
+
+```r
+striata_AMOVA$componentsofcovariance
+```
+
+Variable | Sigma | %
+-------- | ----- | -
+Variations Between Region | 127.11637 | 45.339551
+Variations Between samples Within Region | 23.66852 | 8.442028
+Variations Within samples | 129.58042 | 46.218420
+Total variations | 280.36531 | 100.000000 
+
+```r
+striata_AMOVA$statphi
+```
+ Variable | Phi
+ -------- | ---
+Phi-samples-total | 0.5378158
+Phi-samples-Region | 0.1544449
+Phi-Region-total | 0.4533955
+
+Permutational significance test for AMOVA
+
+```r
+striatasignif <- randtest(striata_AMOVA, nrepet = 999)
+```
+
+```r
+class: krandtest lightkrandtest 
+Monte-Carlo tests
+Call: randtest.amova(xtest = striata_AMOVA, nrepet = 999)
+
+Number of tests:   3 
+
+Adjustment method for multiple comparisons:   none 
+Permutation number:   999 
+                        Test       Obs   Std.Obs   Alter Pvalue
+1  Variations within samples 129.58042 -18.82995    less  0.001
+2 Variations between samples  23.66852  12.40367 greater  0.001
+3  Variations between Region 127.11637  11.27614 greater  0.001
+```
+
