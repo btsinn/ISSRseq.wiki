@@ -35,7 +35,7 @@ For a copy of the guide below at the prompt, simply execute: `ISSRseq_AssembleRe
 
 Each of the flags below are required, and **each is a capital letter**.  
 
-DO NOT include a slash at the end of any file path.  
+**_DO NOT_** include a slash at the end of any file path.  
 
 **-O** [desired prefix of output directory]  
 
