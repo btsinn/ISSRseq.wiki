@@ -240,3 +240,34 @@ barplot(t(DPACmatrix[,1:4]), col = wes_palette(n = 4, name = "Moonrise2"), borde
 ```
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_DPACbarplot.png)
+
+## Outlier loci detection analysis with the PCAdapt package
+
+For more information about outlier detection in the PCAdapt package: https://mran.microsoft.com/snapshot/2016-11-29/web/packages/pcadapt/vignettes/pcadapt.html
+
+Data is analyzed in this package directly from the vcf files.
+```r
+pcadapt_input <- read.pcadapt(input = "Striata_Filtered-0.2_24078.vcf", type = c("vcf"))
+```
+
+Determine number of axes appropriate for analysis. Here we have chosen 4.
+```r
+x <- pcadapt(input = pcadapt_input, K = 20)
+```
+
+```r
+plot(x, option = "screeplot")
+```
+
+
+
+Run PCAdapt analysis and create manhattan plot from results.
+```r
+pcadapt_result <- pcadapt(pcadapt_input, K = 4, LD.clumping = list(size = 200, thr = 0.1))
+```
+
+```r
+plot(pcadapt_result, option = "manhattan")
+```
+
+
