@@ -1,5 +1,5 @@
 ## Overview
-ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_AssembleReference, but uses a user-supplied ISSRseq assembly or genome as a reference. 
+ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_AssembleReference, but uses a user-supplied ISSRseq assembly or genome as a reference.
 
 ## Before you start
 
@@ -16,7 +16,7 @@ ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_Assemb
     sample2  
     etc ...  
 
-4. A reference assembly in FASTA format. Exclude organellar contigs.
+4. A reference assembly in FASTA format. Exclude organellar contigs. Contigs should be numerically and uniquely named.
 
 Do not save the samples file in the read directory.
 
