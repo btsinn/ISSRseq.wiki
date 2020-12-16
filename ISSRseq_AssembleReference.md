@@ -45,7 +45,7 @@ Each of the flags below are required, and **each is a capital letter**.
 
 **-R** [verbatim name of sample to be used for reference assembly]  
 
-**-T** [number of parallel threads]  
+**-T** [number of parallel processing threads -- I recommend not exceeding number of virtualized cores]  
 
 **-M** [minimum post-trim read length]  
 
