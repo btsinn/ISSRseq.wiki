@@ -14,3 +14,4 @@ ISSRseq_CreateBAMs.sh creates a sequence dictionary of the reference and maps tr
 
 > OUTPUT_DIR
 > > bams
+> > > bams directory contains BAM files and associated metrics files
