@@ -19,17 +19,43 @@ zsh (5.4.2-3ubuntu3.1 -- aptitude)
 BBMap and BBDUK ([38.51](https://sourceforge.net/projects/bbmap/files/BBMap_38.51.tar.gz/download))
 
 ### The following packages are required to conduct population genomic analyses using the supplied R script:  
-vcfR   
-poppr   
-ape   
-RColorBrewer   
-igraph   
-ggplot2  
-reshape2  
-LEA  
-netview  
-networkD3   
-radiator  
-parallel  
-pcadapt  
-qvalue  
+
+Package for data processing from VCF file
+
+```r
+install.packages("vcfR")
+```
+
+Packages for population genetic analyses (AMOVA, bootstrapping ect.)
+
+```r
+install.packages("poppr"); install.packages("adegenet"); install.packages("ape"); install.packages("mmod");
+install.packages("magrittr"); install.packages("hierfstat"); install.packages("pegas"); install.packages("qvalue")
+```
+
+Package for local adaptation analysis
+
+```r
+install.packages("pcadapt")
+```
+
+Package for admixture analysis
+
+```r
+install.packages("LEA")
+```
+
+Packages for figures and plots
+
+```r
+install.packages("ggplot2"); install.packages("plot3D"); install.packages("plotly"); install.packages("igraph");
+install.packages("RColorBrewer"); install.packages("grid"); install.packages("R.devices")
+```
+
+Package for Wes Anderson themed color palettes (Range 4-5 colors). 
+Choices are: BottleRocket1, BottleRocket2, Rushmore1, Royal1, Royal2, Zissou1, Darjeeling1, Darjeeling2, Chevalier1,
+FantasticFox1, Moonrise1, Moonrise2, Moonrise3, Cavalcanti1, GrandBudapest1, GrandBudapest2, IsleofDogs1, IsleofDogs2
+
+```r
+install.packages("wesanderson")
+```
