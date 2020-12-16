@@ -261,7 +261,7 @@ plot(x, option = "screeplot")
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Screeplot.png)
 
-Run PCAdapt analysis and create manhattan plot from results.
+Run PCAdapt analysis and create manhattan plot from results. We are interested in the Region population group in this analysis.
 ```r
 pcadapt_result <- pcadapt(pcadapt_input, K = 4, LD.clumping = list(size = 200, thr = 0.1))
 ```
