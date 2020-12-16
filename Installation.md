@@ -11,7 +11,7 @@ _Tested on Ubuntu Linux 16.04 and 18.04 LTS -- no other OS tested._
 abyss-PE ([version 2.2.4](https://github.com/bcgsc/abyss/releases/tag/2.2.4))  
 samtools  (1.7 -- `apt-get install samtools`)  
 picard tools ([version 2.22.8](https://github.com/broadinstitute/picard/releases/tag/2.22.8))  
-GATK  (4.1.6.0 -- compiled from git)  
+GATK  ([version 4.1.8.0](https://github.com/broadinstitute/gatk/releases/tag/4.1.8.0))  
 vcf2phylip  (2.1 -- python script from git)  
 vcftools  (0.1.17 -- compiled from git)  
 pigz (2.4-1 -- aptitude)  
