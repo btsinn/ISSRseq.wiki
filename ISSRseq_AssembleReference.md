@@ -13,7 +13,7 @@ Then ABySS-pe is used to assemble the trimmed reads using a user-specified Kmer.
    sample1_R1.fastq  
    sample1_R2.fastq  
 
-3.  Create a plain, UNIX-encoded text file listing the read file prefix used for each sample, one per line. Leave a blank line at the bottom of the file. For example:  
+3.  Create a plain _**UNIX-encoded**_ text file listing the read file prefix used for each sample, one per line. Leave a blank line at the bottom of the file. For example:  
   
     sample1  
     sample2  
