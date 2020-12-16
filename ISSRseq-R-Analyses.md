@@ -232,7 +232,7 @@ scatter(vcf_dapc, col = wes_palette(n = 4, name = "Moonrise2"), xax = 1, yax = 3
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_DAPCdotplotAxis13.png)
 
-Create a component plot of membership probabilities
+Create a component plot of membership probabilities (current figure displays every other individual in dataset).
 
 ```r
 barplot(t(DPACmatrix[,1:4]), col = wes_palette(n = 4, name = "Moonrise2"), border = NA, space = 0,
