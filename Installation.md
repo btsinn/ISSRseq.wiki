@@ -29,8 +29,14 @@ install.packages("vcfR")
 Packages for population genetic analyses (AMOVA, bootstrapping ect.)
 
 ```r
-install.packages("poppr"); install.packages("adegenet"); install.packages("ape"); install.packages("mmod");
-install.packages("magrittr"); install.packages("hierfstat"); install.packages("pegas"); install.packages("qvalue")
+install.packages("poppr")
+install.packages("adegenet")
+install.packages("ape")
+install.packages("mmod")
+install.packages("magrittr")
+install.packages("hierfstat")
+install.packages("pegas")
+install.packages("qvalue")
 ```
 
 Package for local adaptation analysis
@@ -48,8 +54,13 @@ install.packages("LEA")
 Packages for figures and plots
 
 ```r
-install.packages("ggplot2"); install.packages("plot3D"); install.packages("plotly"); install.packages("igraph");
-install.packages("RColorBrewer"); install.packages("grid"); install.packages("R.devices")
+install.packages("ggplot2")
+install.packages("plot3D")
+install.packages("plotly")
+install.packages("igraph")
+install.packages("RColorBrewer")
+install.packages("grid")
+install.packages("R.devices")
 ```
 
 Package for Wes Anderson themed color palettes (Range 4-5 colors). 
