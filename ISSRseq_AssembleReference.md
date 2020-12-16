@@ -31,20 +31,30 @@ Do not save the samples file in the read directory.
 
 ## Usage  
 
-Usage is as follows:
+Usage is as follows:  
 
-Each of the flags below are required. 
+Each of the flags below are required.  
 
-DO NOT include a slash at the end of any file path.
+DO NOT include a slash at the end of any file path.  
 
--O <desired prefix of output directory [output directory name will end in date and time stamp]>
--I <path to directory containing sequences>
--S <path to the samples file>
--R <verbatim name of sample to be used for reference assembly>
--T <number of parallel threads>
--M <minimum post-trim read length>
--H <number of bases to hard trim from the end of reads>
--P <fasta file of ISSR motifs used>
--K <kmer choice for ABYSS assembly>
--L <minimum assembled contig length>
--N <negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant>
+-O [desired prefix of output directory]  
+
+-I [path to directory containing sequences]  
+
+-S [path to the samples file]  
+
+-R [verbatim name of sample to be used for reference assembly]  
+
+-T [number of parallel threads]  
+
+-M [minimum post-trim read length]  
+
+-H [number of bases to hard trim from the end of reads]  
+
+-P [fasta file of ISSR motifs used]  
+
+-K [kmer choice for ABYSS assembly]  
+
+-L [minimum assembled contig length]  
+
+-N [negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant]  
