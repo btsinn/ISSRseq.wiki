@@ -272,7 +272,7 @@ plot(pcadapt_result, option = "manhattan")
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Manhattan.png)
 
-The Y-axis in the Manhattan plot figure is depicting variant position in the VCF file. To extract positions that are significant (which can then be cross referenced to VCF file to extract outlier loci) the r package 'qvalue' can be used and outliers can be extracted from dataset.
+The Y-axis in the Manhattan plot figure represents the variant position in the VCF file. To extract positions that are significant (which can then be cross referenced to VCF file to identify specific outlier loci) the r package 'qvalue' can be used and outliers can be extracted from dataset.
 
 ```r
 qval <- qvalue(pcadapt_result$pvalues)$qvalues;
