@@ -1,5 +1,5 @@
 ## Overview
-ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_AssembleReference, but uses a user-supplied ISSRseq assembly or genome as a reference.
+ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_AssembleReference, but uses a user-supplied ISSRseq assembly or genome as a reference. Due to the use of a user-supplied reference contaminant filtering and a negative reference are not needed.
 
 ## Before you start
 
