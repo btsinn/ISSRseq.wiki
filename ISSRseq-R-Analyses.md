@@ -259,7 +259,7 @@ x <- pcadapt(input = pcadapt_input, K = 20)
 plot(x, option = "screeplot")
 ```
 
-
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Screeplot.png)
 
 Run PCAdapt analysis and create manhattan plot from results.
 ```r
