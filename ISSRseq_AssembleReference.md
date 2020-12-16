@@ -37,24 +37,24 @@ Each of the flags below are required, and each is a capital letter.
 
 DO NOT include a slash at the end of any file path.  
 
--O [desired prefix of output directory]  
+**-O** [desired prefix of output directory]  
 
--I [path to directory containing sequences]  
+**-I** [path to directory containing sequences]  
 
--S [path to the samples file]  
+**-S** [path to the samples file]  
 
--R [verbatim name of sample to be used for reference assembly]  
+**-R** [verbatim name of sample to be used for reference assembly]  
 
--T [number of parallel threads]  
+**-T** [number of parallel threads]  
 
--M [minimum post-trim read length]  
+**-M** [minimum post-trim read length]  
 
--H [number of bases to hard trim from the end of reads]  
+**-H** [number of bases to hard trim from the end of reads]  
 
--P [fasta file of ISSR motifs used]  
+**-P** [fasta file of ISSR motifs used]  
 
--K [kmer choice for ABYSS assembly]  
+**-K** [kmer choice for ABYSS assembly]  
 
--L [minimum assembled contig length]  
+**-L** [minimum assembled contig length]  
 
--N [negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant]  
+**-N** [negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant]  
