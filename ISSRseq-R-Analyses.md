@@ -174,4 +174,24 @@ Permutation number:   999
 3  Variations between Region 127.11637  11.27614 greater  0.001
 ```
 
+```r
+plot(striatasignif)
+```
+
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_RegionAMOVA.png)
+
+## Population statistics and pairwise Fst with hierfstat package
+
+Convert genind objects from adegenet into a hierfstat data and calculate population statistics. Here we have used Region as our defined population.
+```r
+my_genindFst <- genind2hierfstat(my_genind);
+basicstat <- basic.stats(my_genindFst, diploid = TRUE, digits = 4)
+```
+
+```r
+basicstat$overall
+```
+
+Ho | Hs | Ht | Dst | Htp | Dstp | Fst | Fstp | Fis | Dest
+-- | -- | -- | --- | --- | ---- | --- | ---- | --- | ----
+0.0829 | 0.0968 | 0.1178 | 0.0210 | 0.1252 | 0.0284 | 0.1783 | 0.2269 | 0.1442 | 0.0315
