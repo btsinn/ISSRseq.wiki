@@ -21,6 +21,30 @@ We then BLAST the trimmed and filtered contigs against more than 100 genomes of 
     sample2  
     etc ...  
 
+4. Create or obtain the following FASTA formatted files:
+
+   * A negative reference, which at minimum should be a complete plastome and/or mitochondrial genome of the same, or closely-related, organism as a single FASTA file.
+
+   * A file of the primers and adapters used for PCR and library preparation.
+
 Do not save the samples file in the read directory.
 
 ## Usage  
+
+Usage is as follows:
+
+Each of the flags below are required. 
+
+DO NOT include a slash at the end of any file path.
+
+-O <desired prefix of output directory [output directory name will end in date and time stamp]>
+-I <path to directory containing sequences>
+-S <path to the samples file>
+-R <verbatim name of sample to be used for reference assembly>
+-T <number of parallel threads>
+-M <minimum post-trim read length>
+-H <number of bases to hard trim from the end of reads>
+-P <fasta file of ISSR motifs used>
+-K <kmer choice for ABYSS assembly>
+-L <minimum assembled contig length>
+-N <negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant>
