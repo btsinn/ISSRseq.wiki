@@ -1,5 +1,26 @@
-Overview
+## Overview
 
-Before you start
+First we trim each set of paired reads to exclude reads with a GC content of less than 10% or greater than 90%. We kmer trim reads to remove SSR motifs used as priming sequences and also adapters used for library assembly from our reads. Reads are also trimmed by overlap and trimmed to the same length if an adapter or priming repeat was found in only one of the pair. 
 
-Usage
+We then use ABySS-pe to assemble the trimmed reads from the user-specified reference sample using a Kmer of 91. We then use BBDUK to trim the assembled reference in the same fashion as was used for read trimming, but with the GC content filter now set to 35% and 65% and with the addition of an entropy filter set at 0.85.
+
+We then BLAST the trimmed and filtered contigs against more than 100 genomes of organisms that could be expected to commonly contaminant our plant samples, using an e-value of 0.00001. Loci with e-values below this cutoff are excluded from our final reference, and are segregated into a separate contaminant loci FASTA file, in case the user wants to further explore the origins of these reads.
+
+## Before you start
+
+1. Copy your reads to a new directory. Decompress your reads. Ensure that this directory only contains your reads.
+
+2. Rename forward and reverse reads using the following convention:  
+
+   sample1_R1.fastq  
+   sample1_R2.fastq  
+
+3.  Create a plain text file listing the read file prefix used for each sample, one per line. Leave a blank line at the bottom of the file. For example:  
+  
+    sample1  
+    sample2  
+    etc ...  
+
+Do not save the samples file in the read directory.
+
+## Usage  
