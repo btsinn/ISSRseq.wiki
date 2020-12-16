@@ -174,3 +174,4 @@ Permutation number:   999
 3  Variations between Region 127.11637  11.27614 greater  0.001
 ```
 
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_RegionAMOVA.png)
