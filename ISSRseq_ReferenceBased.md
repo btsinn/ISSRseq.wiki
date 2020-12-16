@@ -10,7 +10,7 @@ ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_Assemb
    sample1_R1.fastq  
    sample1_R2.fastq  
 
-3.  Create a plain text file listing the read file prefix used for each sample, one per line. Leave a blank line at the bottom of the file. For example:  
+3.  Create a plain _**UNIX-encoded**_ text file listing the read file prefix used for each sample, one per line. Leave a blank line at the bottom of the file. For example:  
   
     sample1  
     sample2  
