@@ -230,6 +230,8 @@ Create a dot plot of DAPC results
 scatter(vcf_dapc, col = wes_palette(n = 4, name = "Moonrise2"), xax = 1, yax = 3, cex = 2, scree.da=FALSE, legend = TRUE, grp = my_snpclone@pop)
 ```
 
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_DAPCdotplotAxis13.png)
+
 Create a component plot of membership probabilities using the ggplot2 package
 
 ```r
