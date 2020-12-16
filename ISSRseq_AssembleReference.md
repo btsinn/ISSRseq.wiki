@@ -33,7 +33,7 @@ Do not save the samples file in the read directory.
 
 For a copy of the guide below at the prompt, simply execute: `ISSRseq_AssembleReference.sh help`
 
-Each of the flags below are required, and each is a capital letter.  
+Each of the flags below are required, and **each is a capital letter**.  
 
 DO NOT include a slash at the end of any file path.  
 
