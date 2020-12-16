@@ -223,3 +223,16 @@ Run DAPC to determine membership probabilities.
 ```r
 vcf_dapc <- dapc(my_snpclone, n.pca = 4, n.da = 5)
 ```
+
+Create a dot plot of DAPC results
+
+```r
+scatter(vcf_dapc, col = wes_palette(n = 4, name = "Moonrise2"), xax = 1, yax = 3, cex = 2, scree.da=FALSE, legend = TRUE, grp = my_snpclone@pop)
+```
+
+Create a component plot of membership probabilities using the ggplot2 package
+
+```r
+barplot(t(DPACmatrix[,1:4]), col = wes_palette(n = 4, name = "Moonrise2"), border = NA, space = 0,
+        ylab = "Membership probability", name = DPACmatrix$individual, las=2, legend = TRUE, cex.axis = 0.5, cex.names = 0.3)
+```
