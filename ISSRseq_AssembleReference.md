@@ -31,7 +31,7 @@ Do not save the samples file in the read directory.
 
 ## Usage  
 
-Usage is as follows:  
+For a copy of the guide below at the prompt, simply execute: `ISSRseq_AssembleReference.sh help`
 
 Each of the flags below are required, and each is a capital letter.  
 
