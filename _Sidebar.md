@@ -10,7 +10,7 @@
 2.  [ISSRseq_CreateBAMs](https://github.com/btsinn/ISSRseq/wiki/ISSRseq_CreateBAMs)  
 3.  [ISSRseq_AnalyzeBAMs](https://github.com/btsinn/ISSRseq/wiki/ISSRseq_AnalyzeBAMs)  
 4.  [ISSRseq_CreateMatrices](https://github.com/btsinn/ISSRseq/wiki/ISSRseq_CreateMatrices)  
-5.  [Population Genomics in R]()  
+5.  [Population Genomics in R](https://github.com/btsinn/ISSRseq/wiki/ISSRseq-R-Analyses)  
 
 
 
