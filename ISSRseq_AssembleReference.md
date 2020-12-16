@@ -33,7 +33,7 @@ Do not save the samples file in the read directory.
 
 Usage is as follows:  
 
-Each of the flags below are required.  
+Each of the flags below are required, and each is a capital letter.  
 
 DO NOT include a slash at the end of any file path.  
 
