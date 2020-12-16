@@ -44,3 +44,5 @@ Each of the flags below are required, and **each is a capital letter**.
 **-P** [fasta file of ISSR motifs used]  
 
 **-X** [bbduk trimming kmer, equal to or longer than shortest primer used]
+
+
