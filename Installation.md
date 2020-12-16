@@ -9,7 +9,7 @@ The user can execute any of the supplied BASH scripts.
 _Tested on Ubuntu Linux 16.04 and 18.04 LTS -- no other OS tested._
 
 abyss-PE ([version 2.2.4](https://github.com/bcgsc/abyss/releases/tag/2.2.4))  
-samtools  (1.7 -- aptitude)  
+samtools  (1.7 -- `apt-get install samtools`)  
 picard tools ( -- compiled from git)  
 GATK  (4.1.6.0 -- compiled from git)  
 vcf2phylip  (2.1 -- python script from git)  
