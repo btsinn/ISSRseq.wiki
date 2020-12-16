@@ -270,4 +270,4 @@ pcadapt_result <- pcadapt(pcadapt_input, K = 4, LD.clumping = list(size = 200, t
 plot(pcadapt_result, option = "manhattan")
 ```
 
-
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Manhattan.png)
