@@ -12,7 +12,7 @@ library(vcfR)
 Packages for population genetic analyses (AMOVA, bootstrapping ect.)
 ```r
 library(poppr); library(adegenet); library(ape); library(mmod); 
-library(magrittr); library(hierfstat); library(pegas)
+library(magrittr); library(hierfstat); library(pegas); library(qvalue)
 ```
 
 Package for local adaptation analysis.
@@ -271,3 +271,29 @@ plot(pcadapt_result, option = "manhattan")
 ```
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Manhattan.png)
+
+The Y-axis in the Manhattan plot figure is depicting variant position in the VCF file. To extract positions that are significant (which can then be cross referenced to VCF file to extract outlier loci) the r package 'qvalue' can be used and outliers can be extracted from dataset.
+
+```r
+qval <- qvalue(pcadapt_result$pvalues)$qvalues;
+alpha <- 0.05;
+outliers <- which(qval < alpha)
+```
+
+```
+outliers
+```
+
+```
+[1]    49    63   223   224   238   239   302   348   380   434   456   516   518   523   546   563
+[17]   581   685   688   701   768   769   801   865  1041  1044  1053  1056  1058  1062  1100  1116
+[33]  1174  1220  1267  1364  1398  1466  1484  1493  1537  1642  1651  1669  1725  1776  1857  1859
+[49]  1881  1949  2031  2061  2077  2086  2142  2211  2264  2271  2345  2493  2606  2668  2697  2717
+[65]  2747  2768  2774  2854  2858  2978  2980  3087  3126  3151  3222  3223  3251  3295  3372  3375
+[81]  3408  3464  3466  3467  3611  3625  3670  3689  3710  3768  3907  3908  3947  3951  3952  3955
+[97]  3957  4051  4052  4060  4131  4156  4256  4262  4276  4398  4485  4488  4548  4574  4603  4604
+[113]  4607  4608  4735  4740  4742  4828  4860  4906  4915  4917  4946  4980  5039  5062  5065  5155
+[129]  5176  5273  5367  5426  5451  5453  5532  5547  5572  5684  5725  5742  5763  5794  5812  5907
+[145]  5942  5964  5970  5988  6026  6070  6084  6100  6101  6165  6231  6243  6266  6271  6323  6326
+[161]  6331  6352  6421  6560  6577  6651  6655  6679  6680  6705  6717  6781  6782  6822  6839  6919
+```
