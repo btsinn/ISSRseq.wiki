@@ -195,3 +195,31 @@ basicstat$overall
 Ho | Hs | Ht | Dst | Htp | Dstp | Fst | Fstp | Fis | Dest
 -- | -- | -- | --- | --- | ---- | --- | ---- | --- | ----
 0.0829 | 0.0968 | 0.1178 | 0.0210 | 0.1252 | 0.0284 | 0.1783 | 0.2269 | 0.1442 | 0.0315
+
+Calculate pairwise Fst with method options: "Dch","Da","Ds","Fst","Dm","Dr","Cp", "WC84, "Nei87", or "X2"
+
+```r
+pairwiseFst<-genet.dist(my_genind, method = "WC84")
+```
+
+```r
+                      var-vreelandii-SW-USA var-striata-N-USA Sierra-Nevada
+var-striata-N-USA                 0.2906625                                
+Sierra-Nevada                     0.2351047         0.2105001              
+Coast-Ranges-Cascades             0.2721938         0.2324030     0.0811746
+```
+
+## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
+
+For more information about DAPC in the ADEgenet package: https://adegenet.r-forge.r-project.org/files/tutorial-dapc.pdf
+
+Before starting analysis determine an appropriate number of axes and clusters.
+
+```r
+grp <- find.clusters(my_snpclone, max.n.clust = 40)
+```
+
+Run DAPC to determine membership probabilities.
+```r
+vcf_dapc <- dapc(my_snpclone, n.pca = 4, n.da = 5)
+```
