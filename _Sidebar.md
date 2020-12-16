@@ -1,6 +1,3 @@
-### Overview
-* [Pipeline Walkthrough](https://github.com/btsinn/ISSRseq/wiki/Pipeline-Walkthrough)
-
 ### Installation
 * [Installation](https://github.com/btsinn/ISSRseq/wiki/Installation)
 
