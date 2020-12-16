@@ -56,3 +56,5 @@ Each of the flags below are required, and **each is a capital letter**.
 **-L** [minimum assembled contig length]  
 
 **-N** [negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant]  
+
+**-X** [bbduk trimming kmer, equal to or longer than shortest primer used] 
