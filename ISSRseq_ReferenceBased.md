@@ -25,4 +25,22 @@ Do not save the samples file in the read directory.
 For a copy of the guide below at the prompt, simply execute: `ISSRseq_ReferenceBased.sh help`
 
 Each of the flags below are required, and **each is a capital letter**.  
-## Usage
+
+
+**-O** [desired prefix of output directory]  
+
+**-I** [path to directory containing sequences]  
+
+**-S** [path to the samples file]  
+
+**-R** [path to reference assembly]  
+
+**-T** [number of parallel processing threads -- I recommend not exceeding number of virtualized cores]  
+
+**-M** [minimum post-trim read length]  
+
+**-H** [number of bases to hard trim from the end of reads]  
+
+**-P** [fasta file of ISSR motifs used]  
+
+**-X** [bbduk trimming kmer, equal to or longer than shortest primer used]
