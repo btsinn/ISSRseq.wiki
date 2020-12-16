@@ -41,7 +41,7 @@ Each of the flags below are required, and **each is a capital letter**.
 
 **-S** [path to the samples file]  
 
-**-R** [verbatim name of sample to be used for reference assembly]  
+**-R** [verbatim name of sample to be used for to create the reference assembly]  
 
 **-T** [number of parallel processing threads -- I recommend not exceeding number of virtualized cores]  
 
