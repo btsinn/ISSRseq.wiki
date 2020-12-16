@@ -16,7 +16,7 @@ vcf2phylip  (2.1 -- python script from git)
 vcftools  (0.1.17 -- compiled from git)  
 pigz (2.4-1 -- aptitude)  
 zsh (5.4.2-3ubuntu3.1 -- aptitude)  
-bbmap and bbduk ([38.51](https://sourceforge.net/projects/bbmap/files/BBMap_38.51.tar.gz/download))
+BBMap and BBDUK ([38.51](https://sourceforge.net/projects/bbmap/files/BBMap_38.51.tar.gz/download))
 
 ### The following packages are required to conduct population genomic analyses using the supplied R script:  
 vcfR   
