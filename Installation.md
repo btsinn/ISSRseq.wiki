@@ -17,7 +17,11 @@ vcftools  ([version 0.1.17](https://vcftools.github.io/index.html))
 pigz (2.4-1 -- `apt-get install pigz`)  
 BBMap and BBDUK ([38.51](https://sourceforge.net/projects/bbmap/files/BBMap_38.51.tar.gz/download))
 
-### The following packages are required to conduct population genomic analyses using the supplied R script:  
+## BLAST Database configuration if using ISSRseq_AssembleReference.sh:
+
+
+
+## The following packages are required to conduct population genomic analyses using the supplied R script:  
 
 Package for data processing from VCF file
 
