@@ -8,6 +8,6 @@ First, we apply the reference confidence model of GATK4 using HaplotypeCaller, w
 ## Output Files and Directories
 
 > OUTPUT_DIR
-> > gvcfs -- contains GVCF outputs
+> > gvcfs -- contains GVCF outputs  
 > > variants -- contains VCF outputs
 > > > haplotypecallerBAMs -- contains haplotypecaller locally-realigned BAMs used for genotyping
