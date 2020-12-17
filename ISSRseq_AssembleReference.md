@@ -58,3 +58,10 @@ Each of the flags below are required, and **each is a capital letter**.
 **-N** [negative reference in fasta format to filter reads against, ex. sequenced plastome or specific contaminant]  
 
 **-X** [bbduk trimming kmer, equal to or longer than shortest primer used] 
+
+## Output Files and Directories
+
+> OUTPUT_DIR
+> > trimmed_reads -- contains trimmed read files  
+> > reference -- contains final_reference_assembly.fa and contaminant_loci.fa
+samples.txt -- a copy of the provided samples file
