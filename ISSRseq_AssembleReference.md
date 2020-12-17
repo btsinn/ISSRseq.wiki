@@ -63,5 +63,5 @@ Each of the flags below are required, and **each is a capital letter**.
 
 > OUTPUT_DIR
 > > trimmed_reads -- contains trimmed read files  
-> > reference -- contains final_reference_assembly.fa and contaminant_loci.fa
-samples.txt -- a copy of the provided samples file
+> > reference -- contains final_reference_assembly.fa and contaminant_loci.fa  
+samples.txt -- a copy of the provided samples file  
