@@ -4,6 +4,13 @@ First, we apply the reference confidence model of GATK4 using HaplotypeCaller, w
 
 ## Usage
 
+**_DO NOT_** include a slash at the end of any file path.  
+
+**-O** [desired prefix of output directory]  
+
+**-T** [number of parallel processing threads -- I recommend not exceeding number of virtualized cores]  
+
+**-P** [ploidy of organism]
 
 ## Output Files and Directories
 
