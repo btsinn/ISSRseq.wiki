@@ -12,10 +12,9 @@ abyss-PE ([version 2.2.4](https://github.com/bcgsc/abyss/releases/tag/2.2.4))
 samtools  (1.7 -- `apt-get install samtools`)  
 picard tools ([version 2.22.8](https://github.com/broadinstitute/picard/releases/tag/2.22.8))  
 GATK  ([version 4.1.8.0](https://github.com/broadinstitute/gatk/releases/tag/4.1.8.0))  
-vcf2phylip  (2.1 -- python script from git)  
-vcftools  (0.1.17 -- compiled from git)  
-pigz (2.4-1 -- aptitude)  
-zsh (5.4.2-3ubuntu3.1 -- aptitude)  
+vcf2phylip  ([version 2](https://github.com/edgardomortiz/vcf2phylip/releases/tag/v2.0))  
+vcftools  ([version 0.1.17](https://vcftools.github.io/index.html))  
+pigz (2.4-1 -- `apt-get install pigz`)  
 BBMap and BBDUK ([38.51](https://sourceforge.net/projects/bbmap/files/BBMap_38.51.tar.gz/download))
 
 ### The following packages are required to conduct population genomic analyses using the supplied R script:  
