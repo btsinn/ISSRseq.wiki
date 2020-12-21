@@ -19,6 +19,11 @@ BBMap and BBDUK ([38.51](https://sourceforge.net/projects/bbmap/files/BBMap_38.5
 
 ## BLAST Database configuration if using ISSRseq_AssembleReference.sh:
 
+Prior to using ISSRseq_AssembleReference.sh, the user must create a BLAST database comprising genomes of organisms that they expect as contaminants ([see instructions here](https://www.ncbi.nlm.nih.gov/books/NBK279688/)). 
+
+Once the database is created, open the BASH script in a plain text editor and replace the example path in the BASH script with the path to the created BLAST database. The path is everything after the = sign, below:
+
+`BLASTDB=/usr/local/src/ISSRseq/contam_filters/default_contam_filter_BLASTDB/default_contam_filter.fasta`
 
 
 ## The following packages are required to conduct population genomic analyses using the supplied R script:  
