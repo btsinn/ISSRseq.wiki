@@ -1,5 +1,6 @@
 ## Overview
-ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_AssembleReference, but uses a user-supplied ISSRseq assembly or genome as a reference. Contaminant nor negative reference filtering are not conducted, since it is assumed that the user has supplied a reference consisting only of chromosomes or ISSR amplicons of interest. This script can retain more reads than ISSRseq_AssembleReference.sh, as only the 3' ends of reads are trimmed  rather than trimming of both the 3' and 5' ends.
+ISSRseq_ReferenceBased.sh creates the same directory structure as ISSRseq_AssembleReference, but uses a user-supplied ISSRseq assembly or genome as a reference. Contaminant nor negative reference filtering are not conducted, since it is assumed that the user has supplied a reference consisting only of chromosomes or ISSR amplicons of interest. This script can retain more reads than ISSRseq_AssembleReference.sh, since one round of read trimming is conducted to remove adapter sequences, rather than two rounds in the AssembleReference script (in an attempt to remove SSR motifs and adapters from both ends of the reads in that script, since they are used for de novo assembly).
+
 
 ## Before you start
 
