@@ -238,6 +238,14 @@ Output
 [78]  0.3891733  0.3853907  0.3687565  0.3521972  0.3289799
 ```
 
+Plot 3D PCA results
+
+```r
+colors <- wes_palette(n = 4, name = "Moonrise2")
+colors <- colors[as.numeric(my_genlight@pop)]
+scatter3D(aPCApoints$PC1, aPCApoints$PC2, aPCApoints$PC3, theta = 290, phi = 40, bty = "g",pch = 20, cex = 2, ticktype = "detailed", colvar = NULL, col = colors)
+```
+
 ## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
 
 For more information about DAPC in the ADEgenet package: https://adegenet.r-forge.r-project.org/files/tutorial-dapc.pdf
