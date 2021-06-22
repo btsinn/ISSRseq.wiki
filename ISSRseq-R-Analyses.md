@@ -217,6 +217,8 @@ Run PCA and after evaluating eigenvalues select appropriate number of axes. Here
 aPCA <- glPca(my_genlight)
 ```
 
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Eigenvalues.png?raw=true)
+
 ## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
 
 For more information about DAPC in the ADEgenet package: https://adegenet.r-forge.r-project.org/files/tutorial-dapc.pdf
