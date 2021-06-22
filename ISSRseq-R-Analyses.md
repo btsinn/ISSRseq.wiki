@@ -1,7 +1,7 @@
 
 ## Introduction
 
-The purpose of this script is to provide a guide to the simple population genetic analyses used in our manuscript "ISSRseq: an extensible, low-cost, and efficient method for reduced representation sequencing". More specifically result examples displayed here are from our analysis of the *C. striata* dataset. Packages utilized here are capable of of a large variety of analyses not presented in our work. Additionally, figures in this document were finalized in Adobe Illustrator for publication but can be edited to increase quality within R by the user. For basic scripts used to create figures please reference our full R script.   
+The purpose of this script is to provide a guide to the simple population genetic analyses used in our manuscript "ISSRseq: an extensible, low-cost, and efficient method for reduced representation sequencing". More specifically result examples displayed here are from our analysis of the *C. striata* dataset. Packages utilized here are capable of of a large variety of analyses not presented in our work. Additionally, figures in this document were finalized in Adobe Illustrator for publication but can be edited to increase quality within R by the user.   
 
 ## Package Install
 Package for data processing from VCF file
