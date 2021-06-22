@@ -41,7 +41,7 @@ library(wesanderson)
 
 1. Import GATK filtered VCF file.
 ```r
-filtered_vcf <- read.vcfR("Striata_Filtered-0.2_24078.vcf")
+filtered_vcf <- read.vcfR("striata_vcf_thinned.recode.vcf")
 ```
 
 2. VCF can be stored as different object types including genlight (binary SNPs), genid (allelic counts), and genclone (multilocus genotype for clonal populations).
@@ -128,10 +128,10 @@ striata_AMOVA$results
 
 Variable | Df | Sum Sq | Mean Sq
 -------- | -- | ------ | -------
-Between Region | 4 | 8763.021 | 2190.7552
-Between samples Within Region | 20 | 4134.197 | 206.7099
-Within samples | 58 | 7515.664 | 129.5804
-Total | 82 | 20412.882 | 248.9376
+Between Region | 4 | 2219.0865 | 554.77162
+Between samples Within Region | 20 | 919.4987 | 45.97493
+Within samples | 58 | 1634.8983 | 28.1879
+Total | 82 | 4773.4835 | 58.21321
 
 ```r
 striata_AMOVA$componentsofcovariance
@@ -139,19 +139,19 @@ striata_AMOVA$componentsofcovariance
 
 Variable | Sigma | %
 -------- | ----- | -
-Variations Between Region | 127.11637 | 45.339551
-Variations Between samples Within Region | 23.66852 | 8.442028
-Variations Within samples | 129.58042 | 46.218420
-Total variations | 280.36531 | 100.000000 
+Variations Between Region | 32.607068 | 49.215815
+Variations Between samples Within Region | 5.458261 | 8.238483
+Variations Within samples | 28.187902 | 42.545702
+Total variations | 66.253231 | 100.000000 
 
 ```r
 striata_AMOVA$statphi
 ```
  Variable | Phi
  -------- | ---
-Phi-samples-total | 0.5378158
-Phi-samples-Region | 0.1544449
-Phi-Region-total | 0.4533955
+Phi-samples-total | 0.574543
+Phi-samples-Region | 0.1622254
+Phi-Region-total | 0.4921581
 
 Permutational significance test for AMOVA
 
@@ -169,9 +169,9 @@ Number of tests:   3
 Adjustment method for multiple comparisons:   none 
 Permutation number:   999 
                         Test       Obs   Std.Obs   Alter Pvalue
-1  Variations within samples 129.58042 -18.82995    less  0.001
-2 Variations between samples  23.66852  12.40367 greater  0.001
-3  Variations between Region 127.11637  11.27614 greater  0.001
+1  Variations within samples 28.187902 -18.897416    less  0.001
+2 Variations between samples  5.458261  9.983612 greater  0.001
+3  Variations between Region 32.607068  12.168321 greater  0.001
 ```
 
 ```r
@@ -194,7 +194,7 @@ basicstat$overall
 
 Ho | Hs | Ht | Dst | Htp | Dstp | Fst | Fstp | Fis | Dest
 -- | -- | -- | --- | --- | ---- | --- | ---- | --- | ----
-0.0829 | 0.0968 | 0.1178 | 0.0210 | 0.1252 | 0.0284 | 0.1783 | 0.2269 | 0.1442 | 0.0315
+0.0765 | 0.0955 | 0.1191 | 0.0236 | 0.1274 | 0.032 | 0.1983 | 0.2509 | 0.1992 | 0.0353
 
 Calculate pairwise Fst with method options: "Dch","Da","Ds","Fst","Dm","Dr","Cp", "WC84, "Nei87", or "X2"
 
@@ -204,9 +204,9 @@ pairwiseFst<-genet.dist(my_genind, method = "WC84")
 
 ```r
                       var-vreelandii-SW-USA var-striata-N-USA Sierra-Nevada
-var-striata-N-USA                 0.2906625                                
-Sierra-Nevada                     0.2351047         0.2105001              
-Coast-Ranges-Cascades             0.2721938         0.2324030     0.0811746
+var-striata-N-USA                 0.31484853                                
+Sierra-Nevada                     0.25325256         0.23539583              
+Coast-Ranges-Cascades             0.29789541         0.27089574     0.09334809
 ```
 
 ## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
@@ -240,60 +240,3 @@ barplot(t(DPACmatrix[,1:4]), col = wes_palette(n = 4, name = "Moonrise2"), borde
 ```
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_DPACbarplot.png)
-
-## Outlier loci detection analysis with the PCAdapt package
-
-For more information about outlier detection in the PCAdapt package: https://mran.microsoft.com/snapshot/2016-11-29/web/packages/pcadapt/vignettes/pcadapt.html
-
-Data is analyzed in this package directly from the vcf files.
-```r
-pcadapt_input <- read.pcadapt(input = "Striata_Filtered-0.2_24078.vcf", type = c("vcf"))
-```
-
-Determine number of axes appropriate for analysis. Here we have chosen 4.
-```r
-x <- pcadapt(input = pcadapt_input, K = 20)
-```
-
-```r
-plot(x, option = "screeplot")
-```
-
-![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Screeplot.png)
-
-Run PCAdapt analysis and create manhattan plot from results. We are interested in the Region population group in this analysis.
-```r
-pcadapt_result <- pcadapt(pcadapt_input, K = 4, LD.clumping = list(size = 200, thr = 0.1))
-```
-
-```r
-plot(pcadapt_result, option = "manhattan")
-```
-
-![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_Manhattan.png)
-
-The Y-axis in the Manhattan plot figure represents the variant position in the VCF file. To extract positions that are significant (which can then be cross referenced to VCF file to identify specific outlier loci) the r package 'qvalue' can be used and outliers can be extracted from dataset.
-
-```r
-qval <- qvalue(pcadapt_result$pvalues)$qvalues;
-alpha <- 0.05;
-outliers <- which(qval < alpha)
-```
-
-```
-outliers
-```
-
-```
-[1]    49    63   223   224   238   239   302   348   380   434   456   516   518   523   546   563
-[17]   581   685   688   701   768   769   801   865  1041  1044  1053  1056  1058  1062  1100  1116
-[33]  1174  1220  1267  1364  1398  1466  1484  1493  1537  1642  1651  1669  1725  1776  1857  1859
-[49]  1881  1949  2031  2061  2077  2086  2142  2211  2264  2271  2345  2493  2606  2668  2697  2717
-[65]  2747  2768  2774  2854  2858  2978  2980  3087  3126  3151  3222  3223  3251  3295  3372  3375
-[81]  3408  3464  3466  3467  3611  3625  3670  3689  3710  3768  3907  3908  3947  3951  3952  3955
-[97]  3957  4051  4052  4060  4131  4156  4256  4262  4276  4398  4485  4488  4548  4574  4603  4604
-[113]  4607  4608  4735  4740  4742  4828  4860  4906  4915  4917  4946  4980  5039  5062  5065  5155
-[129]  5176  5273  5367  5426  5451  5453  5532  5547  5572  5684  5725  5742  5763  5794  5812  5907
-[145]  5942  5964  5970  5988  6026  6070  6084  6100  6101  6165  6231  6243  6266  6271  6323  6326
-[161]  6331  6352  6421  6560  6577  6651  6655  6679  6680  6705  6717  6781  6782  6822  6839  6919
-```
