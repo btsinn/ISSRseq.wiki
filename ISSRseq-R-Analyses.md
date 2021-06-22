@@ -203,7 +203,7 @@ pairwiseFst<-genet.dist(my_genind, method = "WC84")
 ```
 
 ```r
-                      var-vreelandii-SW-USA var-striata-N-USA Sierra-Nevada
+                      var-vreelandii-SW-USA   var-striata-N-USA  Sierra-Nevada
 var-striata-N-USA                 0.31484853                                
 Sierra-Nevada                     0.25325256         0.23539583              
 Coast-Ranges-Cascades             0.29789541         0.27089574     0.09334809
