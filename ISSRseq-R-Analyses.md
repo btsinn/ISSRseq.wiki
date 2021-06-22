@@ -209,6 +209,14 @@ Sierra-Nevada                     0.25325256         0.23539583
 Coast-Ranges-Cascades             0.29789541         0.27089574     0.09334809
 ```
 
+## Principle component analysis (PCA) with ADEgenet package
+
+Run PCA and after evaluating eigenvalues select appropriate number of axes. Here we have chosen 4 axes for our analysis.
+
+```r
+aPCA <- glPca(my_genlight)
+```
+
 ## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
 
 For more information about DAPC in the ADEgenet package: https://adegenet.r-forge.r-project.org/files/tutorial-dapc.pdf
