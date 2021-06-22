@@ -269,6 +269,8 @@ scatter(vcf_dapc, col = wes_palette(n = 4, name = "Moonrise2"), xax = 1, yax = 3
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_DAPCdotplotAxis13.png)
 
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_DAPCdotplotAxis13.png?raw=true)
+
 Create a component plot of membership probabilities (current figure displays every other individual in dataset).
 
 ```r
