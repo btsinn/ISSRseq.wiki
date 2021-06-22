@@ -209,7 +209,7 @@ Sierra-Nevada                     0.25325256         0.23539583
 Coast-Ranges-Cascades             0.29789541         0.27089574     0.09334809
 ```
 
-## Principle component analysis (PCA) with ADEgenet package
+## Principle component analysis (PCA) with adegenet package
 
 Run PCA and after evaluating eigenvalues select appropriate number of axes. Here we have chosen 4 axes for our analysis.
 
@@ -248,7 +248,7 @@ scatter3D(aPCApoints$PC1, aPCApoints$PC2, aPCApoints$PC3, theta = 290, phi = 40,
 
 ![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_PCAplot.png?raw=true)
 
-## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
+## Discriminant Analysis of Principle Components (DAPC) with adegenet package
 
 For more information about DAPC in the ADEgenet package: https://adegenet.r-forge.r-project.org/files/tutorial-dapc.pdf
 
