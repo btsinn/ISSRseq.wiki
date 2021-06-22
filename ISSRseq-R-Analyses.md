@@ -178,7 +178,7 @@ Permutation number:   999
 plot(striatasignif)
 ```
 
-![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_RegionAMOVA.png)
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_RegionAMOVA.png?raw=true)
 
 ## Population statistics and pairwise Fst with hierfstat package
 
