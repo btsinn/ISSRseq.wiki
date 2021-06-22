@@ -168,10 +168,10 @@ Number of tests:   3
 
 Adjustment method for multiple comparisons:   none 
 Permutation number:   999 
-                        Test       Obs   Std.Obs   Alter Pvalue
-1  Variations within samples 28.187902 -18.897416    less  0.001
-2 Variations between samples  5.458261  9.983612 greater  0.001
-3  Variations between Region 32.607068  12.168321 greater  0.001
+                        Test         Obs     Std.Obs      Alter Pvalue
+1  Variations within samples   28.187902  -18.897416       less  0.001
+2  Variations between samples   5.458261    9.983612    greater  0.001
+3  Variations between Region   32.607068   12.168321    greater  0.001
 ```
 
 ```r
