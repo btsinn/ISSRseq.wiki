@@ -246,6 +246,8 @@ colors <- colors[as.numeric(my_genlight@pop)]
 scatter3D(aPCApoints$PC1, aPCApoints$PC2, aPCApoints$PC3, theta = 290, phi = 40, bty = "g",pch = 20, cex = 2, ticktype = "detailed", colvar = NULL, col = colors)
 ```
 
+![](https://github.com/btsinn/ISSRseq/blob/master/misc/photos/Striata_PCAplot.png?raw=true)
+
 ## Discriminant Analysis of Principle Components (DAPC) with ADEgenet package
 
 For more information about DAPC in the ADEgenet package: https://adegenet.r-forge.r-project.org/files/tutorial-dapc.pdf
