@@ -1,10 +1,10 @@
 ## Overview
 
-ISSRseq_CreateMatrices.sh uses vcf2phylip to coerce filtered_SNPs.VCF created by ISSRseq_AnalyzeBAMs.sh into SNP data matrices. The user provides a minimum number of samples that a SNP must be identified from in order to be included in the output matrices (see the -S parameter, below). Matrices are saved in the matrices directory and are exported in FASTA, PHYLIP, NEXUS, and binary NEXUS formats. This script can be run several times with the user providing a different parameter values during each run -- the results of each run will also be saved in matrices. The user-supplied value of -S will be included in the file name of the output matrices (for example, -S 1 will result in matrices named filtered_SNPs.min1.nexus, etc.). 
-
-INDELs and SNPs are retained in filtered VCFs saved to the variants directory. SNPs are exported to datasets saved to the matrices directory. 
+ISSRseq_CreateMatrices.sh uses vcf2phylip to coerce filtered_SNPs.VCF created by ISSRseq_AnalyzeBAMs.sh into SNP data matrices. The user provides a minimum number of samples that a SNP must be identified from in order to be included in the output matrices (see the -S parameter, below). SNP matrices are saved in the matrices directory and are exported in FASTA, PHYLIP, NEXUS, and binary NEXUS formats. INDELs and SNPs are retained in filtered VCFs saved to the variants directory.
 
 The file prefixes missing and thinned refer to variant filtering by maximum missing data and physical distance thinning of variants, respectively. Files with the prefix missing_thinned have undergone both filtering steps, with missing data being filtered prior to variant thinning. 
+
+This script can be run several times with the user providing a different parameter values during each run -- the results of each run will also be saved in matrices. The user-supplied value of -S will be included in the file name of the output matrices (for example, -S 1 will result in matrices named filtered_SNPs.min1.nexus, etc.). 
 
 See the [R analyses for ISSRseq page](https://github.com/btsinn/ISSRseq/wiki/ISSRseq-R-Analyses) for a tutorial of how to use the data sets generated here for population genomic analyses using R.
 
