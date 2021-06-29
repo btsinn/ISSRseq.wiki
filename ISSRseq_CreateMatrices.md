@@ -26,5 +26,5 @@ See the [R analyses for ISSRseq page](https://github.com/btsinn/ISSRseq/wiki/ISS
 ## Output Files and Directories
 
 > OUTPUT_DIR
-> > variants -- contains vcf files filtered by user-specified maximum missing data and thinning parameters
-> > matrices -- contains PHYLIP, NEXUS, binary NEXUS, and FASTA formatted SNP matrices
+> > variants -- contains vcf files filtered by user-specified maximum missing data and thinning parameters  
+> > matrices -- contains PHYLIP, NEXUS, binary NEXUS, and FASTA formatted SNP matrices  
