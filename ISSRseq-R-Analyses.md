@@ -44,7 +44,7 @@ library(wesanderson)
 filtered_vcf <- read.vcfR("striata_vcf_thinned.recode.vcf")
 ```
 
-2. VCF can be stored as different object types including genlight (binary SNPs), genid (allelic counts), and genclone (multilocus genotype for clonal populations).
+2. VCF can be stored as different object types including genlight (binary variants), genid (allelic counts), and genclone (multilocus genotype for clonal populations).
 ```r
 my_genlight <- vcfR2genlight(filtered_vcf)
 my_genind <- vcfR2genind(filtered_vcf)
@@ -70,7 +70,7 @@ head(pop_data)
 6 110b_AZ Graham-AZ var-vreelandii-SW-USA 110b_Graham-AZ_var-vreelandii-SW-USA
 ```
 
-5. Make sure to double check that the order of individuals between your population sample file and SNP matrix match.
+5. Make sure to double check that the order of individuals between your population sample file and variant matrix match.
 ```r
 my_genlight@ind.names
 ```
@@ -100,7 +100,7 @@ pop(my_genlight) <- pop_data$V3;
 pop(my_genind) <- pop_data$V3
 ```
 
-7. Next assign strata to your SNP matrix for use in building hierarchies in AMOVA. 
+7. Next assign strata to your variant matrix for use in building hierarchies in AMOVA. 
 ```r
 samplingstrata <- as.data.frame(pop_data$V4);
 strata(my_genlight) <- samplingstrata;
