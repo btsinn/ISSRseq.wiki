@@ -1,8 +1,10 @@
 ## Overview
 
-ISSRseq_CreateMatrices.sh uses vcf2phylip to coerce filtered_SNPs.VCF created by ISSRseq_AnalyzeBAMs.sh into SNP data matrices. The user provides a minimum number of samples that a SNP must be identified from in order to be included in the output matrices (see the -S parameter, below). SNP matrices are saved in the matrices directory and are exported in FASTA, PHYLIP, NEXUS, and binary NEXUS formats. INDELs and SNPs are retained in filtered VCFs saved to the variants directory.
+ISSRseq_CreateMatrices.sh uses vcftools to conduct missingness filtering and variant thinning of the filtered_variants.vcf output by ISSRseq_AnalyzeBAMs and then vcf2phylip to coerce these vcf files into SNP data matrices. INDELs and SNPs are retained in filtered VCFs saved to the variants directory.
 
-The file prefixes missing and thinned refer to variant filtering by maximum missing data and physical distance thinning of variants, respectively. Files with the prefix missing_thinned have undergone both filtering steps, with missing data being filtered prior to variant thinning. 
+The user provides the maximum percent missing data per variant (see the -M parameter, below), the minimum physical distance allowed between variants for thinning (see -D parameter, below), and a minimum number of samples that a SNP must be identified from in order to be included in the output matrices (see the -S parameter, below). SNP matrices are saved in the matrices directory and are exported in FASTA, PHYLIP, NEXUS, and binary NEXUS formats. 
+
+The file prefixes missing and thinned refer to variant filtering by maximum missing data and physical distance thinning of variants, respectively. Files with the prefix missing_thinned have undergone both filtering steps, with variants filtered by missing data prior to variant thinning. 
 
 This script can be run several times with the user providing a different parameter values during each run -- the results of each run will also be saved in matrices. The user-supplied value of -S will be included in the file name of the output matrices (for example, -S 1 will result in matrices named filtered_SNPs.min1.nexus, etc.). 
 
