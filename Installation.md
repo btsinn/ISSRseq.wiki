@@ -2,8 +2,10 @@
 
 To clone the most recent version of the ISSRseq pipeline, execute the following commands:
 
-`git clone https://github.com/btsinn/ISSRseq.git`  
+`git clone https://github.com/btsinn/ISSRseq.git`
+  
 `cd ISSRseq`  
+
 `chmod +x *.sh`
 
 Then, ensure you can execute the ISSRseq scripts when in any directory by including the ISSRseq directory into your path variable. Execute the following, replacing the 'full_path_to_ISSRseq_dir' portion of the line below with the full path to your ISSRseq directory:  
