@@ -241,6 +241,7 @@ Output
 Plot 3D PCA results
 
 ```r
+aPCApoints<-as.data.frame(aPCA$scores, row.names = TRUE)
 colors <- wes_palette(n = 4, name = "Moonrise2")
 colors <- colors[as.numeric(my_genlight@pop)]
 scatter3D(aPCApoints$PC1, aPCApoints$PC2, aPCApoints$PC3, theta = 290, phi = 40, bty = "g",pch = 20, cex = 2, ticktype = "detailed", colvar = NULL, col = colors)
